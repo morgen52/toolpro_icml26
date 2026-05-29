@@ -1,0 +1,70 @@
+{
+  "case_id": 6,
+  "subtitle": "动态端点：修改待处理订单物品",
+  "source_markdown": "exp2/实验设计.md",
+  "collections": {
+    "customers": [
+      {
+        "id": 6,
+        "first_name": "Mei",
+        "last_name": "Patel",
+        "zip_code": "76165",
+        "primary_address": "123 Old St, City",
+        "preferred_payment_method": "paypal_4768213"
+      }
+    ],
+    "orders": [
+      {
+        "id": 1,
+        "order_number": "#W4082615",
+        "customer_id": 6,
+        "status": "pending",
+        "shipping_address": "123 Old St, City",
+        "items": [
+          "1096508426"
+        ],
+        "total": 55.0
+      },
+      {
+        "id": 2,
+        "order_number": "#S12345",
+        "customer_id": 6,
+        "status": "shipped",
+        "shipping_address": "123 Old St, City",
+        "items": [
+          "shipped_item_789"
+        ],
+        "total": 30.0
+      },
+      {
+        "id": 3,
+        "order_number": "#D12345",
+        "customer_id": 6,
+        "status": "delivered",
+        "shipping_address": "123 Old St, City",
+        "items": [
+          "old_delivered_item_456"
+        ],
+        "total": 40.0
+      }
+    ],
+    "exchange_logs": []
+  },
+  "validation": {
+    "exchange_logs": {
+      "compare_only_fields": [
+        "order_number",
+        "old_items",
+        "new_items"
+      ],
+      "ignore_fields": [
+        "id",
+        "created_at",
+        "updated_at",
+        "user_created",
+        "user_updated"
+      ],
+      "notes": "exchange_logs 不按 id/时间戳判定；Case 3 成功时与期望集合做多重集/条数一致比较（实现见验证器）。"
+    }
+  }
+}

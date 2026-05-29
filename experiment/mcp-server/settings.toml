@@ -1,0 +1,27 @@
+# MCP Server 配置文件
+[server]
+name = "local-apis-mcp-server"
+version = "1.0.0"
+description = "MCP服务器，提供Directus、Memos和MinIO的API工具"
+
+# Directus 配置
+[directus]
+base_url = "http://localhost:8055"
+admin_email = "admin@example.com"
+admin_password = "admin123"
+
+# Memos 配置
+[memos]
+base_url = "http://13.236.69.67:8001"
+api_version = "v1"
+access_token = "eyJhbGciOiJIUzI1NiIsImtpZCI6InYxIiwidHlwIjoiSldUIn0.eyJuYW1lIjoicm9vdCIsImlzcyI6Im1lbW9zIiwic3ViIjoiMSIsImF1ZCI6WyJ1c2VyLmFjY2Vzcy10b2tlbiJdLCJpYXQiOjE3NjM2MDQwMDB9.SXJ3KGi9lJCuHgHCuC318RzXNHl682kh7I-HVDbZmYI"
+# 测试用的备忘录名称
+test_memo_name = "memos/Pzb955ShBq4DHkYf3yn4BV"
+
+# MinIO 配置
+[minio]
+endpoint = "127.0.0.1:9000"
+access_key = "minioadmin"
+secret_key = "minioadmin"
+secure = false
+bucket_name = "mybucket"

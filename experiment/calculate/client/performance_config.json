@@ -1,0 +1,14 @@
+{
+  "threshold": 100,
+  "buffer_factor": 0.4,
+  "performance_data": {
+    "mcp_direct_call_time": 0.0,
+    "direct_call_count": 0,
+    "wasm_generate_time": 0.0,
+    "wasm_compilation_time": 0.0,
+    "wasm_call_time": 0.0,
+    "wasm_compilation_count": 0,
+    "wasm_generate_count": 0,
+    "wasm_call_count": 0
+  }
+}

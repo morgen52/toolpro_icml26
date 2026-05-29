@@ -1,0 +1,6 @@
+# MCP服务器依赖
+mcp>=1.0.0
+httpx>=0.25.0
+pydantic>=2.0.0
+minio>=7.0.0
+toml>=0.10.2

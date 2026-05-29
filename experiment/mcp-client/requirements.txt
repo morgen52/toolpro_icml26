@@ -1,0 +1,24 @@
+# MCP Client 依赖包
+
+# HTTP客户端
+httpx>=0.25.0
+
+# 配置文件解析
+toml>=0.10.2
+
+# 异步支持
+asyncio
+
+# 日志和系统
+logging
+subprocess
+json
+pathlib
+dataclasses
+typing
+
+# 可选：如果需要更高级的JSON处理
+# orjson>=3.9.0
+
+# 可选：如果需要更好的错误处理
+# rich>=13.0.0

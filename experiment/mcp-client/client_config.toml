@@ -1,0 +1,31 @@
+# MCP Client 配置文件
+
+# LLM 配置
+[llm]
+model = "qwen3-max"
+base_url = "https://dashscope.aliyuncs.com/compatible-mode/v1"
+api_key = "sk-4deb7c21bc32424290dfb2dc127f4054"
+
+# 服务器配置
+[servers]
+
+[servers.local_apis]
+name = "local-apis"
+description = "本地APIs MCP服务器，提供Directus、Memos和MinIO工具"
+command = ["python", "run_server.py"]
+working_directory = "../mcp-server"
+enabled = true
+
+# 可选：添加更多服务器
+# [servers.another_server]
+# name = "another-server"
+# description = "另一个MCP服务器"
+# command = ["python", "another_server.py"]
+# working_directory = "../another-server"
+# enabled = false
+
+# 客户端配置
+[client]
+timeout = 120
+max_retries = 3
+log_level = "INFO"

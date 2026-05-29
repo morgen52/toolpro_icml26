@@ -1,0 +1,8 @@
+psutil>=5.9.0
+asyncio
+json
+statistics
+pathlib
+datetime
+threading
+subprocess
