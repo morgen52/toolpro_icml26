@@ -1,8 +1,10 @@
-# ToolPro
+# ToolPro: Code Mode for Tool Orchestration
 
-ToolPro is a research artifact for executable tool programs in LLM agents. Instead of asking an agent to make many step-by-step API calls, ToolPro asks the model to generate a small effect-annotated program, compiles it to WebAssembly, executes it against MCP-style tools, and uses replay/fallback policies to keep writes conservative.
+[ICML 2026 paper](https://proceedings.mlr.press/v306/liu26cb.html) · [arXiv](https://arxiv.org/abs/2606.19992) · [Research blog](https://morgen52.github.io/blog/toolpro-code-mode/) · [BibTeX](#cite-toolpro)
 
-This repository contains both the main paper experiment scripts and the supplementary ToolPro benchmark runner.
+Code Mode, also called **programmatic tool calling (PTC)**, lets an agent use code to orchestrate tool calls. A program can combine MCP tools, Web APIs, and local functions, passing results between calls and using loops and branches.
+
+ToolPro studies how to make these programs a service interface. The research artifact compiles effect-annotated tool programs to WebAssembly, executes them against MCP-style services, and uses replay and fallback during repair. It includes the main paper experiments and the supplementary benchmark runner.
 
 ## Start Here
 
@@ -239,3 +241,19 @@ Most experiment checks require local services and credentials. For documentation
 ToolPro treats external API interaction as a representation problem. Static tool endpoints often force agents to carry control flow in their prompt state and make many stepwise calls. ToolPro instead emits an executable tool program with explicit READ/WRITE effects, executes it in a Wasm sandbox, and uses replay/fallback policies around repair.
 
 This differs from code-as-planning work that uses code mainly as an internal scratchpad: the generated program here is the action representation over the external tool/API surface. It also differs from GraphQL or server-side batching because it does not require a predeclared schema of workflow families.
+
+## Cite ToolPro
+
+```bibtex
+@inproceedings{pmlr-v306-liu26cb,
+  title     = {Beyond Static Endpoints: Tool Programs as an Interface for Flexible Agentic Web Services},
+  author    = {Liu, Mugeng and Li, Shuoqi and Zhang, Yixuan and Ma, Yun},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {77285--77297},
+  year      = {2026},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/liu26cb.html}
+}
+```
